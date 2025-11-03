@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Database
+database/*.db
+database/*.db-journal
+database/*.db-wal
+
+# Logs
+logs/*.log
+*.log
+
+# Uploads
+uploads/temp/*
+uploads/processed/*
+uploads/results/*
+!uploads/.gitkeep
+
+# Test coverage
+coverage/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+build/
